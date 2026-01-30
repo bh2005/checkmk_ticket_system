@@ -1,0 +1,14 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+# CheckMK Ticket System - Notification Script
+
+import sys
+import os
+
+# Add plugin path - OMD_ROOT is always set by CheckMK
+sys.path.insert(0, os.path.join(os.environ['OMD_ROOT'], 'local/lib/python3'))
+
+from cmk_addons.plugins.ticket_system.hooks.event_handler import main
+
+if __name__ == "__main__":
+    main()

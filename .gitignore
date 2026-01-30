@@ -1,0 +1,36 @@
+# Build artifacts
+build/
+*.mkp
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Database (local testing)
+*.db
+
+# Environment
+.env
+.venv/
+env/
+venv/
