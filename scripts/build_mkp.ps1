@@ -203,7 +203,7 @@ Write-Host "  mkp add /tmp/ticket_system-${VERSION}.mkp"
 Write-Host "  mkp enable ticket_system 2.1.0"
 Write-Host ""
 Write-Host "After install:" -ForegroundColor Yellow
-Write-Host "  1. Create database: mkdir -p `$OMD_ROOT/var/ticket_system"
+Write-Host "  1. Create database: mkdir -p `$OMD_ROOT/var/check_mk/ticket_system"
 Write-Host "  2. Restart: omd restart apache"
 Write-Host "  3. Access: Setup > Events > Ticket System"
 Write-Host ""

@@ -144,7 +144,7 @@ def main():
         # Try to find it in standard OMD location
         omd_root = os.environ.get('OMD_ROOT')
         if omd_root:
-            db_path = os.path.join(omd_root, 'var', 'ticket_system', 'tickets.db')
+            db_path = os.path.join(omd_root, 'var', 'check_mk', 'ticket_system', 'tickets.db')
         else:
             print("Usage: python3 fix_database.py /path/to/tickets.db")
             print("   or: Run as OMD site user (OMD_ROOT will be detected)")
