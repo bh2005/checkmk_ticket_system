@@ -72,11 +72,13 @@ echo -e "${GREEN}  ✓ Backend installed${NC}"
 echo -e "${YELLOW}[2/5]${NC} Installing GUI plugins..."
 mkdir -p "$OMD_ROOT/local/lib/check_mk/gui/plugins/wato"
 mkdir -p "$OMD_ROOT/local/lib/check_mk/gui/plugins/pages"
+mkdir -p "$OMD_ROOT/local/lib/check_mk/gui/plugins/sidebar"
 
 cp "$SRC_DIR/gui/plugins/wato/ticket_system.py" "$OMD_ROOT/local/lib/check_mk/gui/plugins/wato/"
 cp "$SRC_DIR/gui/plugins/wato/ticket_system_main_module.py" "$OMD_ROOT/local/lib/check_mk/gui/plugins/wato/"
 cp "$SRC_DIR/gui/plugins/wato/ticket_system_notification.py" "$OMD_ROOT/local/lib/check_mk/gui/plugins/wato/"
 cp "$SRC_DIR/gui/plugins/pages/ticket_system_ajax.py" "$OMD_ROOT/local/lib/check_mk/gui/plugins/pages/"
+cp "$SRC_DIR/gui/plugins/sidebar/ticket_system_snap.py" "$OMD_ROOT/local/lib/check_mk/gui/plugins/sidebar/"
 
 echo -e "${GREEN}  ✓ GUI plugins installed${NC}"
 

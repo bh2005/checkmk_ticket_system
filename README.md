@@ -162,8 +162,10 @@ checkmk_ticket_system/
 │   │   │   ├── ticket_system.py          # Main dashboard
 │   │   │   ├── ticket_system_main_module.py  # Menu registration
 │   │   │   └── ticket_system_notification.py # Notification params
-│   │   └── pages/
-│   │       └── ticket_system_ajax.py     # AJAX auto-refresh
+│   │   ├── pages/
+│   │   │   └── ticket_system_ajax.py     # AJAX auto-refresh
+│   │   └── sidebar/
+│   │       └── ticket_system_snap.py     # Sidebar snap-in
 │   └── notifications/
 │       └── ticket_system                 # Notification script
 ├── scripts/

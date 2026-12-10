@@ -36,6 +36,7 @@ echo -e "${GREEN}  ✓ Clean${NC}"
 echo -e "${YELLOW}[2/6]${NC} Creating directory structure..."
 mkdir -p "$BUILD_DIR/gui/plugins/wato"
 mkdir -p "$BUILD_DIR/gui/plugins/pages"
+mkdir -p "$BUILD_DIR/gui/plugins/sidebar"
 mkdir -p "$BUILD_DIR/lib/python3/cmk_addons/plugins/ticket_system/backend"
 mkdir -p "$BUILD_DIR/lib/python3/cmk_addons/plugins/ticket_system/hooks"
 mkdir -p "$BUILD_DIR/lib/python3/cmk_addons/plugins/ticket_system/api"
@@ -54,6 +55,7 @@ cp "$SRC_DIR/gui/plugins/wato/ticket_system.py" "$BUILD_DIR/gui/plugins/wato/"
 cp "$SRC_DIR/gui/plugins/wato/ticket_system_main_module.py" "$BUILD_DIR/gui/plugins/wato/"
 cp "$SRC_DIR/gui/plugins/wato/ticket_system_notification.py" "$BUILD_DIR/gui/plugins/wato/"
 cp "$SRC_DIR/gui/plugins/pages/ticket_system_ajax.py" "$BUILD_DIR/gui/plugins/pages/"
+cp "$SRC_DIR/gui/plugins/sidebar/ticket_system_snap.py" "$BUILD_DIR/gui/plugins/sidebar/"
 
 # Lib files (goes into lib.tar)
 cp "$SRC_DIR/lib/python3/cmk_addons/plugins/ticket_system/__init__.py" "$BUILD_DIR/lib/python3/cmk_addons/plugins/ticket_system/"
@@ -88,7 +90,8 @@ cat > "$BUILD_DIR/package/info" << 'EOF'
  'files': {'gui': ['plugins/wato/ticket_system.py',
                    'plugins/wato/ticket_system_main_module.py',
                    'plugins/wato/ticket_system_notification.py',
-                   'plugins/pages/ticket_system_ajax.py'],
+                   'plugins/pages/ticket_system_ajax.py',
+                   'plugins/sidebar/ticket_system_snap.py'],
            'lib': ['python3/cmk_addons/plugins/ticket_system/__init__.py',
                    'python3/cmk_addons/plugins/ticket_system/fix_database.py',
                    'python3/cmk_addons/plugins/ticket_system/diagnose.sh',
