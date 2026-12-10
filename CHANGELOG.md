@@ -10,6 +10,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Sidebar snap-in "Ticket System" with ticket statistics (open/closed, last 24 hours, open tickets by priority), auto-refresh every 30 seconds and links to the dashboard
 
+### Fixed
+- Database path in `install.sh`, `fix_database.py` and the MKP build hints: `$OMD_ROOT/var/check_mk/ticket_system/` (where the backend stores `tickets.db`) instead of `$OMD_ROOT/var/ticket_system/`; `fix_database.py` without an argument now finds the database
+
 ## [2.1.0] - 2026-01-30
 
 ### Added

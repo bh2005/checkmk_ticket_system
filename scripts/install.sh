@@ -91,8 +91,8 @@ echo -e "${GREEN}  ✓ Notification script installed${NC}"
 
 # 4. Database directory
 echo -e "${YELLOW}[4/5]${NC} Setting up database directory..."
-mkdir -p "$OMD_ROOT/var/ticket_system"
-chmod 755 "$OMD_ROOT/var/ticket_system"
+mkdir -p "$OMD_ROOT/var/check_mk/ticket_system"
+chmod 755 "$OMD_ROOT/var/check_mk/ticket_system"
 echo -e "${GREEN}  ✓ Database directory ready${NC}"
 
 # 5. Clear cache & restart
