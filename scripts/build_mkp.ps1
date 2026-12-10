@@ -31,6 +31,7 @@ Write-Host "[2/6] Creating directory structure..." -ForegroundColor Yellow
 $dirs = @(
     "gui/plugins/wato",
     "gui/plugins/pages",
+    "gui/plugins/sidebar",
     "lib/python3/cmk_addons/plugins/ticket_system/backend",
     "lib/python3/cmk_addons/plugins/ticket_system/hooks",
     "lib/python3/cmk_addons/plugins/ticket_system/api",
@@ -51,6 +52,7 @@ Copy-Item "$SRC_DIR/gui/plugins/wato/ticket_system.py" "$BUILD_DIR/gui/plugins/w
 Copy-Item "$SRC_DIR/gui/plugins/wato/ticket_system_main_module.py" "$BUILD_DIR/gui/plugins/wato/"
 Copy-Item "$SRC_DIR/gui/plugins/wato/ticket_system_notification.py" "$BUILD_DIR/gui/plugins/wato/"
 Copy-Item "$SRC_DIR/gui/plugins/pages/ticket_system_ajax.py" "$BUILD_DIR/gui/plugins/pages/"
+Copy-Item "$SRC_DIR/gui/plugins/sidebar/ticket_system_snap.py" "$BUILD_DIR/gui/plugins/sidebar/"
 
 # Lib files
 Copy-Item "$SRC_DIR/lib/python3/cmk_addons/plugins/ticket_system/__init__.py" "$BUILD_DIR/lib/python3/cmk_addons/plugins/ticket_system/"
@@ -84,7 +86,8 @@ $infoPython = @'
  'files': {'gui': ['plugins/wato/ticket_system.py',
                    'plugins/wato/ticket_system_main_module.py',
                    'plugins/wato/ticket_system_notification.py',
-                   'plugins/pages/ticket_system_ajax.py'],
+                   'plugins/pages/ticket_system_ajax.py',
+                   'plugins/sidebar/ticket_system_snap.py'],
            'lib': ['python3/cmk_addons/plugins/ticket_system/__init__.py',
                    'python3/cmk_addons/plugins/ticket_system/fix_database.py',
                    'python3/cmk_addons/plugins/ticket_system/diagnose.sh',
